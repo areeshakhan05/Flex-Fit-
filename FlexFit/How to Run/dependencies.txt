@@ -1,0 +1,15 @@
+commands:
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+python -m venv venv
+.\venv\Scripts\activate
+
+
+
+
+
+
+
+dependencies:
+pip install flask flask-sqlalchemy
+
+after finishing type python app.py

@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexFit | Premium Supplements</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght=800;900&family=Oswald:wght=500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fas fa-dumbbell"></i>
+                <span>Flex<span class="logo-accent">Fit</span></span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#classes" class="nav-link">Classes</a></li>
+                <li><a href="index.html#booking" class="nav-link">Booking</a></li>
+                <li><a href="index.html#faq" class="nav-link">FAQ</a></li>
+                <li><a href="supplements.html" class="nav-link active">Supplements</a></li>
+                <li><a href="equipment.html" class="nav-link">Equipment</a></li>
+                <li><a href="#" class="nav-link membership-modal-trigger">Membership</a></li>
+            </ul>
+
+            <div class="nav-cta">
+                <a href="index.html#booking" class="btn btn-primary btn-sm">Book Now</a>
+            </div>
+
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero supplements-hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-slide-up">
+                    <span class="hero-highlight">Premium</span>
+                    <span class="hero-highlight">Supplements</span>
+                </h1>
+                <p class="hero-subtitle animate-slide-up delay-1">
+                    Fuel your performance with science-backed supplements. From protein to pre-workout, we've got
+                    everything you need to maximize your results.
+                </p>
+                <div class="hero-buttons animate-slide-up delay-2">
+                    <a href="#supplements" class="btn btn-primary btn-lg">
+                        <i class="fas fa-shopping-cart"></i> Shop Now
+                    </a>
+                    <!-- <a href="#features" class="btn btn-secondary btn-lg">
+                        <i class="fas fa-star"></i> Learn More
+                    </a> -->
+                </div>
+                <div class="hero-stats animate-fade-in delay-3">
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Quality Tested</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24h</span>
+                        <span class="stat-label">Delivery Available</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">30-Day</span>
+                        <span class="stat-label">Money Back</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image animate-slide-left">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1593095948071-474c5cc2989d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                        alt="Premium Supplements">
+                    <div class="image-badge">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Lab Tested</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-waves">
+            <svg viewBox="0 0 1200 150" preserveAspectRatio="none">
+                <path
+                    d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z"
+                    opacity=".25" fill="currentColor"></path>
+                <path
+                    d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z"
+                    opacity=".5" fill="currentColor"></path>
+                <path
+                    d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z"
+                    fill="currentColor"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Supplements Grid -->
+    <section class="classes-section" id="supplements">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Our Premium Supplements</h2>
+                <p class="section-subtitle">Carefully selected supplements to support your fitness journey. Third-party
+                    tested for quality and purity.</p>
+            </div>
+
+            <div class="classes-grid" id="supplementsGrid">
+                <!-- Supplements will be loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section class="booking-section" id="order">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Order Supplements</h2>
+                <p class="section-subtitle">Select your supplements and place your order. Free shipping on orders over
+                    $75.</p>
+            </div>
+
+            <div class="booking-container">
+                <div class="booking-form-container animate-on-scroll">
+                    <form id="supplementOrderForm" class="booking-form">
+                        <div class="form-header">
+                            <h3><i class="fas fa-shopping-bag"></i> Place Your Order</h3>
+                            <p class="form-subtitle">Fill in your details to complete your purchase</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="supplementName" class="form-label">
+                                <i class="fas fa-capsules"></i> Full Name
+                            </label>
+                            <input type="text" id="supplementName" class="form-control"
+                                placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="supplementEmail" class="form-label">
+                                <i class="fas fa-envelope"></i> Email Address
+                            </label>
+                            <input type="email" id="supplementEmail" class="form-control" placeholder="Enter your email"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="supplementPhone" class="form-label">
+                                <i class="fas fa-phone"></i> Phone Number
+                            </label>
+                            <input type="tel" id="supplementPhone" class="form-control"
+                                placeholder="Enter your phone number">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="supplementAddress" class="form-label">
+                                <i class="fas fa-home"></i> Shipping Address
+                            </label>
+                            <textarea id="supplementAddress" class="form-control"
+                                placeholder="Enter your full shipping address" rows="3" required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">
+                                <i class="fas fa-credit-card"></i> Payment Method
+                            </label>
+                            <div class="payment-options">
+                                <label class="payment-option">
+                                    <input type="radio" name="paymentMethod" value="cash" checked>
+                                    <span>Cash on Delivery</span>
+                                </label>
+                                <label class="payment-option">
+                                    <input type="radio" name="paymentMethod" value="card">
+                                    <span>Credit/Debit Card</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Card Details (hidden by default) -->
+                        <div id="cardDetails" style="display: none;">
+                            <div class="form-group">
+                                <label for="cardNumber" class="form-label">
+                                    <i class="fas fa-credit-card"></i> Card Number
+                                </label>
+                                <input type="text" id="cardNumber" class="form-control"
+                                    placeholder="1234 5678 9012 3456">
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="expiryDate" class="form-label">
+                                        <i class="fas fa-calendar"></i> Expiry Date
+                                    </label>
+                                    <input type="text" id="expiryDate" class="form-control" placeholder="MM/YY">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="cvv" class="form-label">
+                                        <i class="fas fa-lock"></i> CVV
+                                    </label>
+                                    <input type="text" id="cvv" class="form-control" placeholder="123">
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block" id="submitSupplementOrder">
+                            <i class="fas fa-check-circle"></i> Place Order
+                        </button>
+
+                        <div class="form-footer">
+                            <p><i class="fas fa-shield-alt"></i> Your order is secured with 256-bit encryption</p>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="booking-summary-container animate-on-scroll">
+                    <div class="booking-summary">
+                        <div class="summary-header">
+                            <h3><i class="fas fa-receipt"></i> Order Summary</h3>
+                            <div class="summary-live">
+                                <span class="live-indicator"></span>
+                                Live Update
+                            </div>
+                        </div>
+
+                        <div class="summary-content" id="supplementCart">
+                            <div class="cart-empty" id="cartEmpty">
+                                <i class="fas fa-shopping-cart"></i>
+                                <p>Your cart is empty</p>
+                                <p>Select supplements to add to your order</p>
+                            </div>
+                            <!-- Cart items will be loaded here -->
+                        </div>
+
+                        <div class="summary-item summary-total">
+                            <span>Total Cost</span>
+                            <span id="supplementTotal">$0.00</span>
+                        </div>
+
+                        <div class="summary-features">
+                            <h4><i class="fas fa-truck"></i> Shipping Info</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Free shipping on orders over $75</li>
+                                <li><i class="fas fa-check"></i> 1-2 business day processing</li>
+                                <li><i class="fas fa-check"></i> Discreet packaging</li>
+                                <li><i class="fas fa-check"></i> 30-day money back guarantee</li>
+                                <li><i class="fas fa-check"></i> Lab tested for purity</li>
+                            </ul>
+                        </div>
+
+                        <div class="summary-action">
+                            <button class="btn btn-secondary btn-block" id="clearCart">
+                                <i class="fas fa-trash"></i> Clear Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="booking-success" id="supplementOrderSuccess">
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h4>Order Confirmed!</h4>
+                        <p>Your supplement order has been received. You will receive a confirmation email shortly.</p>
+                        <button class="btn btn-outline" id="orderAgain">Order Again</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-dumbbell"></i>
+                        <span>Flex<span class="logo-accent">Fit</span></span>
+                    </div>
+                    <p class="footer-tagline">Your Strength, Scheduled. Boutique fitness booking reimagined.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#classes">Classes</a></li>
+                        <li><a href="index.html#booking">Booking</a></li>
+                        <li><a href="index.html#faq">FAQ</a></li>
+                        <li><a href="supplements.html">Supplements</a></li>
+                        <li><a href="equipment.html">Equipment</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact Us</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Fitness Street, NY 10001</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> supplements@flexfit.com</li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p>Subscribe for fitness tips and exclusive offers.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn btn-primary btn-sm">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Areesha Khan and Nabiha Ilyas. All rights reserved.</p>
+                <p>Backend development and UI improvements assisted by Syed Taha Manzar.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <!-- Membership Modal -->
+    <div class="modal-overlay" id="membershipModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3><i class="fas fa-crown"></i> Membership Terms</h3>
+                <button class="modal-close" id="closeModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="membership-tiers">
+                    <div class="tier">
+                        <div class="tier-header">
+                            <h4>Basic</h4>
+                            <div class="tier-price">$99<span>/month</span></div>
+                        </div>
+                        <ul class="tier-features">
+                            <li><i class="fas fa-check"></i> 4 sessions per month</li>
+                            <li><i class="fas fa-check"></i> Access to all classes</li>
+                            <li><i class="fas fa-check"></i> Basic locker room</li>
+                            <li><i class="fas fa-times"></i> No rollover sessions</li>
+                        </ul>
+                    </div>
+
+                    <div class="tier tier-popular">
+                        <div class="tier-badge">Most Popular</div>
+                        <div class="tier-header">
+                            <h4 style="margin-top: 10px;">Pro</h4>
+                            <div class="tier-price">$199<span>/month</span></div>
+                        </div>
+                        <ul class="tier-features">
+                            <li><i class="fas fa-check"></i> 8 sessions per month</li>
+                            <li><i class="fas fa-check"></i> PRO trainer access</li>
+                            <li><i class="fas fa-check"></i> Premium locker room</li>
+                            <li><i class="fas fa-check"></i> 2 rollover sessions</li>
+                        </ul>
+                    </div>
+
+                    <div class="tier">
+                        <div class="tier-header">
+                            <h4>Elite</h4>
+                            <div class="tier-price">$299<span>/month</span></div>
+                        </div>
+                        <ul class="tier-features">
+                            <li><i class="fas fa-check"></i> Unlimited sessions</li>
+                            <li><i class="fas fa-check"></i> ELITE trainer access</li>
+                            <li><i class="fas fa-check"></i> VIP facilities</li>
+                            <li><i class="fas fa-check"></i> Nutrition planning</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="modal-terms">
+                    <h4>Join the FlexFit Community</h4>
+                    <p>To start your journey, please visit our main branch to secure your membership in person.
+                        By joining, you agree to our facility rules and cancellation policy. Membership fees
+                        are billed monthly and require 30 days' notice for cancellation. All sessions are
+                        subject to availability and must be booked in advance through our system once your
+                        account is active.</p>
+                </div>
+
+                <div class="modal-actions">
+                    <button class="btn btn-primary" id="agreeTerms">
+                        <i class="fas fa-check"></i> I Agree to Terms
+                    </button>
+                    <button class="btn btn-outline" id="cancelModal">
+                        Cancel
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <!-- Cart Modal -->
+    <div class="modal-overlay" id="cartModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+                <button class="modal-close" id="closeCartModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div id="cartItemsModal">
+                    <p>Cart is empty</p>
+                </div>
+                <div class="modal-actions">
+                    <button class="btn btn-primary" id="checkoutModal">
+                        <i class="fas fa-shopping-bag"></i> Checkout
+                    </button>
+                    <button class="btn btn-outline" id="continueShopping">
+                        Continue Shopping
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="supplements.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

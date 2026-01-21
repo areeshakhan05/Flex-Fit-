@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexFit | Your Strength, Scheduled</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght=800;900&family=Oswald:wght=500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fas fa-dumbbell"></i>
+                <span>Flex<span class="logo-accent">Fit</span></span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#classes" class="nav-link">Classes</a></li>
+                <li><a href="#booking" class="nav-link">Booking</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+                <li><a href="supplements.html" class="nav-link">Supplements</a></li>
+                <li><a href="equipment.html" class="nav-link">Equipment</a></li>
+                <li><a href="#" class="nav-link membership-modal-trigger">Membership</a></li>
+            </ul>
+
+            <div class="nav-cta">
+                <a href="#booking" class="btn btn-primary btn-sm">Book Now</a>
+            </div>
+
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-slide-up">
+                    <span class="hero-highlight">Your Strength,</span>
+                    <span class="hero-highlight">Scheduled.</span>
+                </h1>
+                <p class="hero-subtitle animate-slide-up delay-1">
+                    Experience boutique fitness reimagined. Book premium classes with elite trainers in real-time,
+                    with no interruptions to your flow.
+                </p>
+                <div class="hero-buttons animate-slide-up delay-2">
+                    <a href="#booking" class="btn btn-primary btn-lg">
+                        <i class="fas fa-calendar-check"></i> Book First Session
+                    </a>
+                    <a href="#classes" class="btn btn-secondary btn-lg">
+                        <i class="fas fa-play-circle"></i> View Classes
+                    </a>
+                </div>
+                <div class="hero-stats animate-fade-in delay-3">
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Active Members</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Satisfaction Rate</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Booking Available</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image animate-slide-left">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                        alt="Personal Training Session">
+                    <div class="image-badge">
+                        <i class="fas fa-bolt"></i>
+                        <span>Live Booking Available</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-waves">
+            <svg viewBox="0 0 1200 150" preserveAspectRatio="none">
+                <path
+                    d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z"
+                    opacity=".25" fill="currentColor"></path>
+                <path
+                    d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z"
+                    opacity=".5" fill="currentColor"></path>
+                <path
+                    d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z"
+                    fill="currentColor"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Classes Section -->
+    <section class="classes-section" id="classes">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Premium Fitness Classes</h2>
+                <p class="section-subtitle">Choose from our curated selection of expert-led classes designed to
+                    challenge and transform you.</p>
+            </div>
+
+            <div class="classes-grid">
+                <!-- Class 1 -->
+                <div class="class-card animate-on-scroll">
+                    <div class="class-card-inner">
+                        <div class="class-image">
+                            <img src="https://images.unsplash.com/photo-1599447421416-3414500d18a5?auto=format&fit=crop&w=1470&q=80"
+                                alt="Men's Yoga Class" style="width:100%; height:auto;">
+                            <div class="class-badge">
+                                <i class="fas fa-spa"></i>
+                            </div>
+                        </div>
+                        <div class="class-content">
+                            <div class="class-header">
+                                <span class="class-category">Mind & Body</span>
+                                <span class="class-duration">60 min</span>
+                            </div>
+                            <h3 class="class-title">Vinyasa Yoga Flow</h3>
+                            <p class="class-description">Dynamic sequence linking breath with movement to build
+                                strength, flexibility, and mindfulness.</p>
+                            <div class="class-footer">
+                                <div class="trainer-badge badge-pro">PRO Trainer</div>
+                                <div class="class-price">$40<span>/session</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Class 2 -->
+                <div class="class-card animate-on-scroll">
+                    <div class="class-card-inner">
+                        <div class="class-image">
+                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                                alt="HIIT Class">
+                            <div class="class-badge">
+                                <i class="fas fa-fire"></i>
+                            </div>
+                        </div>
+                        <div class="class-content">
+                            <div class="class-header">
+                                <span class="class-category">High Intensity</span>
+                                <span class="class-duration">45 min</span>
+                            </div>
+                            <h3 class="class-title">HIIT Blast</h3>
+                            <p class="class-description">Maximum calorie burn with high-intensity intervals combining
+                                cardio and strength exercises.</p>
+                            <div class="class-footer">
+                                <div class="trainer-badge badge-elite">ELITE Trainer</div>
+                                <div class="class-price">$60<span>/session</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Class 3 -->
+                <div class="class-card animate-on-scroll">
+                    <div class="class-card-inner">
+                        <div class="class-image">
+                            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1470&q=80"
+                                alt="Powerlifting Training" style="width:100%; height:auto;">
+                            <div class="class-badge">
+                                <i class="fas fa-dumbbell"></i>
+                            </div>
+                        </div>
+                        <div class="class-content">
+                            <div class="class-header">
+                                <span class="class-category">Strength</span>
+                                <span class="class-duration">75 min</span>
+                            </div>
+                            <h3 class="class-title">Powerlifting</h3>
+                            <p class="class-description">Build raw strength with compound movements, progressive
+                                overload, and proper form coaching.</p>
+                            <div class="class-footer">
+                                <div class="trainer-badge badge-pro">PRO Trainer</div>
+                                <div class="class-price">$45<span>/session</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Class 4 -->
+                <div class="class-card animate-on-scroll">
+                    <div class="class-card-inner">
+                        <div class="class-image">
+                            <img src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                                alt="Pilates Class">
+                            <div class="class-badge">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                        </div>
+                        <div class="class-content">
+                            <div class="class-header">
+                                <span class="class-category">Core & Flexibility</span>
+                                <span class="class-duration">50 min</span>
+                            </div>
+                            <h3 class="class-title">Reformer Pilates</h3>
+                            <p class="class-description">Low-impact workout focusing on core strength, posture, and
+                                full-body alignment.</p>
+                            <div class="class-footer">
+                                <div class="trainer-badge badge-elite">ELITE Trainer</div>
+                                <div class="class-price">$55<span>/session</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Class 5 -->
+                <div class="class-card animate-on-scroll">
+                    <div class="class-card-inner">
+                        <div class="class-image">
+                            <img src="https://images.unsplash.com/photo-1576678927484-cc907957088c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                                alt="Boxing Class">
+                            <div class="class-badge">
+                                <i class="fas fa-fist-raised"></i>
+                            </div>
+                        </div>
+                        <div class="class-content">
+                            <div class="class-header">
+                                <span class="class-category">Combat</span>
+                                <span class="class-duration">60 min</span>
+                            </div>
+                            <h3 class="class-title">Boxing Fundamentals</h3>
+                            <p class="class-description">Learn proper technique, footwork, and combinations for a
+                                full-body cardio workout.</p>
+                            <div class="class-footer">
+                                <div class="trainer-badge badge-elite">ELITE Trainer</div>
+                                <div class="class-price">$65<span>/session</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Class 6 -->
+                <div class="class-card animate-on-scroll">
+                    <div class="class-card-inner">
+                        <div class="class-image">
+                            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                                alt="Cycling Class">
+                            <div class="class-badge">
+                                <i class="fas fa-bicycle"></i>
+                            </div>
+                        </div>
+                        <div class="class-content">
+                            <div class="class-header">
+                                <span class="class-category">Cardio</span>
+                                <span class="class-duration">45 min</span>
+                            </div>
+                            <h3 class="class-title">Spin & Burn</h3>
+                            <p class="class-description">High-energy indoor cycling class with motivating music and
+                                calorie-torching intervals.</p>
+                            <div class="class-footer">
+                                <div class="trainer-badge badge-pro">PRO Trainer</div>
+                                <div class="class-price">$35<span>/session</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking-section" id="booking">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Instant Booking System</h2>
+                <p class="section-subtitle">Reserve your session in real-time with our seamless, no-refresh booking
+                    experience.</p>
+            </div>
+
+            <div class="booking-container">
+                <div class="booking-form-container animate-on-scroll">
+                    <form id="bookingForm" class="booking-form">
+                        <div class="form-header">
+                            <h3><i class="fas fa-calendar-alt"></i> Book Your Session</h3>
+                            <p class="form-subtitle">Fill in your details to secure your spot</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="name" class="form-label">
+                                <i class="fas fa-user"></i> Full Name
+                            </label>
+                            <input type="text" id="name" class="form-control" placeholder="Enter your full name"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">
+                                <i class="fas fa-envelope"></i> Email Address
+                            </label>
+                            <input type="email" id="email" class="form-control" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="classType" class="form-label">
+                                    <i class="fas fa-dumbbell"></i> Class Type
+                                </label>
+                                <select id="classType" class="form-control" required>
+                                    <option value="" disabled selected>Select a class</option>
+                                    <option value="yoga">Vinyasa Yoga Flow</option>
+                                    <option value="hiit">HIIT Blast</option>
+                                    <option value="strength">Powerlifting</option>
+                                    <option value="pilates">Reformer Pilates</option>
+                                    <option value="boxing">Boxing Fundamentals</option>
+                                    <option value="cycling">Spin & Burn</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="trainer" class="form-label">
+                                    <i class="fas fa-award"></i> Trainer Level
+                                </label>
+                                <select id="trainer" class="form-control" required>
+                                    <option value="" disabled selected>Select trainer level</option>
+                                    <option value="pro">PRO Trainer - $40/session</option>
+                                    <option value="elite">ELITE Trainer - $60/session</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">
+                                <i class="fas fa-calendar-week"></i> Number of Sessions
+                            </label>
+                            <div class="quantity-selector">
+                                <button type="button" class="quantity-btn" id="decreaseSessions">
+                                    <i class="fas fa-minus"></i>
+                                </button>
+                                <div class="quantity-display" id="sessionCount">1</div>
+                                <button type="button" class="quantity-btn" id="increaseSessions">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date" class="form-label">
+                                <i class="fas fa-clock"></i> Preferred Date
+                            </label>
+                            <input type="date" id="date" class="form-control" required>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block" id="submitBooking">
+                            <i class="fas fa-lock"></i> Confirm Booking
+                        </button>
+
+                        <div class="form-footer">
+                            <p><i class="fas fa-shield-alt"></i> Your booking is secured with 256-bit encryption</p>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="booking-summary-container animate-on-scroll">
+                    <div class="booking-summary">
+                        <div class="summary-header">
+                            <h3><i class="fas fa-receipt"></i> Booking Summary</h3>
+                            <div class="summary-live">
+                                <span class="live-indicator"></span>
+                                Live Update
+                            </div>
+                        </div>
+
+                        <div class="summary-content">
+                            <div class="summary-item">
+                                <span>Base Price (<span id="summarySessionCount">1</span> session)</span>
+                                <span id="basePrice">$40.00</span>
+                            </div>
+                            <div class="summary-item">
+                                <span>Trainer Level</span>
+                                <span id="trainerRate">PRO ($40/session)</span>
+                            </div>
+                            <div class="summary-item">
+                                <span>Facility Fee</span>
+                                <span id="facilityFee">$5.00</span>
+                            </div>
+                            <div class="summary-item summary-total">
+                                <span>Total Cost</span>
+                                <span id="totalPrice">$45.00</span>
+                            </div>
+                        </div>
+
+                        <div class="summary-features">
+                            <h4><i class="fas fa-star"></i> What's Included</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Personalized workout plan</li>
+                                <li><i class="fas fa-check"></i> Premium equipment access</li>
+                                <li><i class="fas fa-check"></i> Progress tracking dashboard</li>
+                                <li><i class="fas fa-check"></i> Post-session recovery guidance</li>
+                                <li><i class="fas fa-check"></i> 24/7 trainer support via app</li>
+                            </ul>
+                        </div>
+
+                        <div class="summary-action">
+                            <button class="btn btn-secondary btn-block" id="calculatePrice">
+                                <i class="fas fa-calculator"></i> Update Price
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="booking-success" id="bookingSuccess">
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h4>Booking Confirmed!</h4>
+                        <p>Your session has been successfully booked. You will receive a confirmation email shortly.</p>
+                        <button class="btn btn-outline" id="bookAnother">Book Another Session</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Get answers to common questions about our booking system and policies.</p>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-column animate-on-scroll">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>What is your cancellation policy?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>You can cancel or reschedule your session up to 24 hours before the appointment without
+                                any charge. Cancellations within 24 hours will incur a 50% fee. No-shows will be charged
+                                the full session amount.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>What should I bring to my first session?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Please bring workout attire, a water bottle, and a towel. We provide all necessary
+                                equipment. For yoga and pilates classes, we have mats available, but you're welcome to
+                                bring your own if preferred.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>How do I change or upgrade my membership?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>You can upgrade or change your membership plan at any time through your account
+                                dashboard. Changes will be reflected in your next billing cycle. Downgrades may be
+                                subject to a one-time adjustment fee.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-column animate-on-scroll">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>What's the difference between PRO and ELITE trainers?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>PRO trainers are certified professionals with 3+ years of experience. ELITE trainers have
+                                5+ years of experience, additional specializations, and often work with competitive
+                                athletes. Both provide excellent coaching, but ELITE trainers offer more advanced
+                                programming.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Is there a discount for booking multiple sessions?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes! We offer package discounts: 5 sessions (10% off), 10 sessions (15% off), and 20
+                                sessions (20% off). These discounts are automatically applied during booking.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Do you offer virtual training sessions?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, we offer virtual sessions with all our trainers. You can book virtual sessions
+                                through the same booking system, and you'll receive a Zoom link 30 minutes before your
+                                session.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Modal -->
+    <div class="modal-overlay" id="membershipModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3><i class="fas fa-crown"></i> Membership Terms</h3>
+                <button class="modal-close" id="closeModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="membership-tiers">
+                    <div class="tier">
+                        <div class="tier-header">
+                            <h4>Basic</h4>
+                            <div class="tier-price">$99<span>/month</span></div>
+                        </div>
+                        <ul class="tier-features">
+                            <li><i class="fas fa-check"></i> 4 sessions per month</li>
+                            <li><i class="fas fa-check"></i> Access to all classes</li>
+                            <li><i class="fas fa-check"></i> Basic locker room</li>
+                            <li><i class="fas fa-times"></i> No rollover sessions</li>
+                        </ul>
+                    </div>
+
+                    <div class="tier tier-popular">
+                        <div class="tier-badge">Most Popular</div>
+                        <div class="tier-header">
+                            <h4 style="margin-top: 10px;">Pro</h4>
+                            <div class="tier-price">$199<span>/month</span></div>
+                        </div>
+                        <ul class="tier-features">
+                            <li><i class="fas fa-check"></i> 8 sessions per month</li>
+                            <li><i class="fas fa-check"></i> PRO trainer access</li>
+                            <li><i class="fas fa-check"></i> Premium locker room</li>
+                            <li><i class="fas fa-check"></i> 2 rollover sessions</li>
+                        </ul>
+                    </div>
+
+                    <div class="tier">
+                        <div class="tier-header">
+                            <h4>Elite</h4>
+                            <div class="tier-price">$299<span>/month</span></div>
+                        </div>
+                        <ul class="tier-features">
+                            <li><i class="fas fa-check"></i> Unlimited sessions</li>
+                            <li><i class="fas fa-check"></i> ELITE trainer access</li>
+                            <li><i class="fas fa-check"></i> VIP facilities</li>
+                            <li><i class="fas fa-check"></i> Nutrition planning</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="modal-terms">
+                    <h4>Join the FlexFit Community</h4>
+                    <p>To start your journey, please visit our main branch to secure your membership in person.
+                        By joining, you agree to our facility rules and cancellation policy. Membership fees
+                        are billed monthly and require 30 days' notice for cancellation. All sessions are
+                        subject to availability and must be booked in advance through our system once your
+                        account is active.</p>
+                </div>
+
+                <div class="modal-actions">
+                    <button class="btn btn-primary" id="agreeTerms">
+                        <i class="fas fa-check"></i> I Agree to Terms
+                    </button>
+                    <button class="btn btn-outline" id="cancelModal">
+                        Cancel
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-dumbbell"></i>
+                        <span>Flex<span class="logo-accent">Fit</span></span>
+                    </div>
+                    <p class="footer-tagline">Your Strength, Scheduled. Boutique fitness booking reimagined.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#classes">Classes</a></li>
+                        <li><a href="#booking">Booking</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="supplements.html">Supplements</a></li>
+                        <li><a href="equipment.html">Equipment</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact Us</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Fitness Street, NY 10001</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@flexfit.com</li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p>Subscribe for fitness tips and exclusive offers.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn btn-primary btn-sm">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Areesha Khan and Nabiha Ilyas. All rights reserved.</p>
+                <p>Backend development and UI improvements assisted by Syed Taha Manzar.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
